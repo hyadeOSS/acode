@@ -1,4 +1,4 @@
-## ACode (mariowOS/ACode)
+## ACode (mariowstech/ACode)
 
 ACode (abbr. app code) is the IDE for building hyadeOS apps, laid out like a full desktop IDE and drawn in hyadeOS's own glass style.
 
